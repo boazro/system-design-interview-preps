@@ -17,6 +17,7 @@ See [CLAUDE.md](CLAUDE.md) for the full engineering guidelines these implementat
 ├── README.md              # this file
 ├── CLAUDE.md               # engineering guidelines
 ├── url-shortener/          # one question
+├── rate-limiter/           # distributed API rate limiter (GCRA on Redis)
 │   ├── README.md           # requirements, design decisions, trade-offs
 │   ├── package.json
 │   ├── tsconfig.json
